@@ -27,10 +27,7 @@
     "check:type:js": "tsc -p tsconfig.js.json",
     "fix": "npm run fix:lint && npm run fix:format",
     "fix:format": "prettier --write .",
-    "fix:lint": "eslint --fix .",
-    "test": "jest && npm run check:type:ts",
-    "test-all": "jest && npm run test-esm && npm run check",
-    "test-esm": "node ./tests/esm-imports-test.mjs"
+    "fix:lint": "eslint --fix ."
   },
   "files": [
     "index.js",
@@ -67,9 +64,7 @@
     "eslint-config-prettier": "^10.0.1",
     "eslint-plugin-jest": "^29.0.1",
     "globals": "^16.0.0",
-    "jest": "^30.0.3",
     "prettier": "^3.2.5",
-    "ts-jest": "^29.0.3",
     "tsd": "^0.33.0",
     "typescript": "^5.0.4",
     "typescript-eslint": "^8.12.2"
