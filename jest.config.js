@@ -1,9 +1,7 @@
 const config = {
   testEnvironment: 'node',
   collectCoverage: true,
-  transform: {
-    '^.+\\.tsx?$': ['ts-jest', { tsconfig: 'tsconfig.ts.json' }],
-  },
+  // transform removed: no TypeScript support
   testPathIgnorePatterns: ['/node_modules/'],
 };
 
